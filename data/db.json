@@ -1,0 +1,67 @@
+{
+  "recipes": [
+    {
+      "id": "1",
+      "title": "Spaghetti Bolognese",
+      "ingredients": [
+        "500g ground beef",
+        "1 onion, diced",
+        "2 garlic cloves, minced",
+        "400g canned tomatoes",
+        "2 tbsp tomato paste",
+        "1 cup red wine (optional)",
+        "Salt and pepper",
+        "Olive oil"
+      ],
+      "method": "Heat olive oil in a large pan and cook the diced onion until soft. Add garlic and ground beef, browning the meat while breaking it up. Stir in tomato paste and cook for a minute, then add canned tomatoes and red wine if using. Season with salt and pepper, bring to a simmer, and let it cook gently for 30-45 minutes until the sauce has thickened. Serve over pasta with grated parmesan cheese.",
+      "cookingTime": "45 minutes"
+    },
+    {
+      "id": "2",
+      "title": "Chicken Stir Fry",
+      "ingredients": [
+        "400g chicken breast, sliced",
+        "2 bell peppers, sliced",
+        "1 onion, sliced",
+        "2 tbsp soy sauce",
+        "1 tbsp honey",
+        "2 garlic cloves, minced",
+        "1 tbsp vegetable oil",
+        "Salt and pepper"
+      ],
+      "method": "Heat oil in a wok or large pan over high heat. Add chicken and cook until golden. Add onion, peppers, and garlic, stir-frying for 3-4 minutes until vegetables are tender-crisp. Mix soy sauce and honey, then pour over the chicken and vegetables. Toss everything together and cook for another minute. Season with salt and pepper and serve with rice.",
+      "cookingTime": "15 minutes"
+    },
+    {
+      "id": "3",
+      "title": "Margherita Pizza",
+      "ingredients": [
+        "1 pizza base",
+        "200g mozzarella cheese, sliced",
+        "4 tbsp tomato sauce",
+        "Fresh basil leaves",
+        "2 tbsp olive oil",
+        "Salt and pepper",
+        "1 garlic clove, minced"
+      ],
+      "method": "Preheat oven to 220°C. Spread tomato sauce evenly over the pizza base, leaving a border for the crust. Add minced garlic, then arrange mozzarella slices on top. Drizzle with olive oil and season with salt and pepper. Bake for 12-15 minutes until the crust is golden and cheese is bubbly. Remove from oven and top with fresh basil leaves before serving.",
+      "cookingTime": "20 minutes"
+    },
+    {
+      "id": "4",
+      "title": "Beef Tacos",
+      "ingredients": [
+        "400g ground beef",
+        "1 packet taco seasoning",
+        "8 taco shells",
+        "1 cup shredded lettuce",
+        "1 tomato, diced",
+        "1 cup shredded cheese",
+        "Sour cream",
+        "1 onion, diced"
+      ],
+      "method": "Cook ground beef in a pan over medium heat until browned, breaking it up as it cooks. Add diced onion and cook until soft. Stir in taco seasoning and follow packet instructions, usually adding a little water and simmering for 5 minutes. Warm taco shells according to package directions. Fill each shell with the beef mixture and top with lettuce, tomato, cheese, and sour cream as desired.",
+      "cookingTime": "20 minutes"
+    }
+  ]
+}
